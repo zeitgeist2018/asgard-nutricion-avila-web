@@ -1,14 +1,10 @@
 {
-  "updated": "2026-11-27T20:26:02+00:00",
-  "start": "2026-10-28",
-  "end": "2026-11-28",
+  "updated": "2026-11-28T19:14:36+00:00",
+  "start": "2026-10-29",
+  "end": "2026-11-29",
   "days": 30,
-  "total": 319,
+  "total": 330,
   "daily": [
-    {
-      "day": "2026-10-28",
-      "count": 0
-    },
     {
       "day": "2026-10-29",
       "count": 0
@@ -131,6 +127,10 @@
     },
     {
       "day": "2026-11-28",
+      "count": 11
+    },
+    {
+      "day": "2026-11-29",
       "count": 0
     }
   ],
@@ -139,43 +139,61 @@
       "path": "/",
       "title": "Asgard Nutrición Deportiva",
       "group": "home",
-      "count": 108
+      "count": 109
     },
     {
       "path": "/blog/navidad-en-agosto-y-otros-problemas-del-mundo",
       "title": "Navidad en agosto y otros problemas del mundo.",
       "group": "post",
-      "count": 64
+      "count": 65
     },
     {
       "path": "/blog/creatina-suplemento-indispensable-o-gasto-prescindible",
       "title": "Creatina, suplemento indispensable o gasto prescindible.",
       "group": "post",
-      "count": 47
+      "count": 48
     },
     {
       "path": "/blog.html",
       "title": "Blog",
       "group": "blog",
-      "count": 28
+      "count": 29
     },
     {
       "path": "/blog/principios-de-individualidad-dosis-y-frecuencias-de-entrenamiento",
       "title": "Principios de individualidad, dosis y frecuencias de entrenamiento.",
       "group": "post",
-      "count": 26
+      "count": 27
     },
     {
       "path": "/catalogo.html",
       "title": "Catálogo",
       "group": "other",
-      "count": 16
+      "count": 17
     },
     {
       "path": "/blog/ashwagandha-cortisol-y-la-vida-de-locos-que-llevamos",
       "title": "Ashwagandha, cortisol, y la vida de locos que llevamos.",
       "group": "post",
-      "count": 7
+      "count": 8
+    },
+    {
+      "path": "/blog/cuando-la-motivacion-no-es-suficiente",
+      "title": "Cuando la motivación no es suficiente",
+      "group": "post",
+      "count": 5
+    },
+    {
+      "path": "/blog/la-secta-del-arroz-y-pollo",
+      "title": "La secta del arroz y pollo",
+      "group": "post",
+      "count": 5
+    },
+    {
+      "path": "/blog/glutamina-ese-aminoacido-que-todos-toma-y-no-saben-para-que",
+      "title": "Glutamina, ese aminoácido que todos toma y no saben para qué.",
+      "group": "post",
+      "count": 5
     },
     {
       "path": "/blog/recuerdo-de-un-pasado-mejor",
@@ -184,20 +202,8 @@
       "count": 5
     },
     {
-      "path": "/blog/cuando-la-motivacion-no-es-suficiente",
-      "title": "Cuando la motivación no es suficiente",
-      "group": "post",
-      "count": 4
-    },
-    {
-      "path": "/blog/la-secta-del-arroz-y-pollo",
-      "title": "La secta del arroz y pollo",
-      "group": "post",
-      "count": 4
-    },
-    {
-      "path": "/blog/glutamina-ese-aminoacido-que-todos-toma-y-no-saben-para-que",
-      "title": "Glutamina, ese aminoácido que todos toma y no saben para qué.",
+      "path": "/blog/la-realidad-de-la-suplementacion-hoy-en-dia",
+      "title": "La realidad de la suplementación hoy en día.",
       "group": "post",
       "count": 4
     },
@@ -206,25 +212,19 @@
       "title": "¿En qué nos diferenciamos de las otras tiendas de suplementación?",
       "group": "post",
       "count": 3
-    },
-    {
-      "path": "/blog/la-realidad-de-la-suplementacion-hoy-en-dia",
-      "title": "La realidad de la suplementación hoy en día.",
-      "group": "post",
-      "count": 3
     }
   ],
   "entries": {
-    "navidad-en-agosto-y-otros-problemas-del-mundo": 64,
-    "creatina-suplemento-indispensable-o-gasto-prescindible": 47,
-    "principios-de-individualidad-dosis-y-frecuencias-de-entrenamiento": 26,
-    "ashwagandha-cortisol-y-la-vida-de-locos-que-llevamos": 7,
+    "navidad-en-agosto-y-otros-problemas-del-mundo": 65,
+    "creatina-suplemento-indispensable-o-gasto-prescindible": 48,
+    "principios-de-individualidad-dosis-y-frecuencias-de-entrenamiento": 27,
+    "ashwagandha-cortisol-y-la-vida-de-locos-que-llevamos": 8,
+    "cuando-la-motivacion-no-es-suficiente": 5,
+    "la-secta-del-arroz-y-pollo": 5,
+    "glutamina-ese-aminoacido-que-todos-toma-y-no-saben-para-que": 5,
     "recuerdo-de-un-pasado-mejor": 5,
-    "cuando-la-motivacion-no-es-suficiente": 4,
-    "la-secta-del-arroz-y-pollo": 4,
-    "glutamina-ese-aminoacido-que-todos-toma-y-no-saben-para-que": 4,
-    "en-que-nos-diferenciamos-de-las-otras-tiendas-de-suplementacion": 3,
-    "la-realidad-de-la-suplementacion-hoy-en-dia": 3
+    "la-realidad-de-la-suplementacion-hoy-en-dia": 4,
+    "en-que-nos-diferenciamos-de-las-otras-tiendas-de-suplementacion": 3
   },
   "locations": [
     {
@@ -234,6 +234,10 @@
     {
       "name": "United States",
       "count": 21
+    },
+    {
+      "name": "Poland",
+      "count": 17
     },
     {
       "name": "Canada",
@@ -249,10 +253,6 @@
     },
     {
       "name": "Netherlands",
-      "count": 6
-    },
-    {
-      "name": "Poland",
       "count": 6
     },
     {
@@ -307,7 +307,7 @@
   "browsers": [
     {
       "name": "Chrome",
-      "count": 208
+      "count": 219
     },
     {
       "name": "Safari",
@@ -333,7 +333,7 @@
     },
     {
       "name": "macOS",
-      "count": 32
+      "count": 43
     },
     {
       "name": "Linux",
