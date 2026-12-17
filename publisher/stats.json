@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-16T05:21:01+00:00",
-  "start": "2026-11-16",
-  "end": "2026-12-17",
+  "updated": "2026-12-17T03:46:53+00:00",
+  "start": "2026-11-17",
+  "end": "2026-12-18",
   "days": 30,
-  "total": 190,
+  "total": 137,
   "daily": [
-    {
-      "day": "2026-11-16",
-      "count": 53
-    },
     {
       "day": "2026-11-17",
       "count": 24
@@ -132,6 +128,10 @@
     {
       "day": "2026-12-17",
       "count": 0
+    },
+    {
+      "day": "2026-12-18",
+      "count": 0
     }
   ],
   "pages": [
@@ -139,37 +139,31 @@
       "path": "/",
       "title": "Asgard Nutrición Deportiva",
       "group": "home",
-      "count": 61
+      "count": 46
     },
     {
       "path": "/blog/creatina-suplemento-indispensable-o-gasto-prescindible",
       "title": "Creatina, suplemento indispensable o gasto prescindible.",
       "group": "post",
-      "count": 49
+      "count": 24
     },
     {
       "path": "/catalogo.html",
       "title": "Catálogo",
       "group": "other",
-      "count": 24
+      "count": 18
     },
     {
       "path": "/blog.html",
       "title": "Blog",
       "group": "blog",
-      "count": 14
+      "count": 8
     },
     {
       "path": "/blog/cuando-la-motivacion-no-es-suficiente",
       "title": "Cuando la motivación no es suficiente",
       "group": "post",
       "count": 6
-    },
-    {
-      "path": "/blog/principios-de-individualidad-dosis-y-frecuencias-de-entrenamiento",
-      "title": "Principios de individualidad, dosis y frecuencias de entrenamiento.",
-      "group": "post",
-      "count": 5
     },
     {
       "path": "/blog/la-secta-del-arroz-y-pollo",
@@ -188,6 +182,12 @@
       "title": "Ashwagandha, cortisol, y la vida de locos que llevamos.",
       "group": "post",
       "count": 5
+    },
+    {
+      "path": "/blog/principios-de-individualidad-dosis-y-frecuencias-de-entrenamiento",
+      "title": "Principios de individualidad, dosis y frecuencias de entrenamiento.",
+      "group": "post",
+      "count": 4
     },
     {
       "path": "/blog/en-que-nos-diferenciamos-de-las-otras-tiendas-de-suplementacion",
@@ -229,7 +229,7 @@
   "locations": [
     {
       "name": "Spain",
-      "count": 113
+      "count": 63
     },
     {
       "name": "Poland",
@@ -253,7 +253,7 @@
     },
     {
       "name": "United States",
-      "count": 8
+      "count": 6
     },
     {
       "name": "France",
@@ -276,10 +276,6 @@
       "count": 1
     },
     {
-      "name": "Sweden",
-      "count": 1
-    },
-    {
       "name": "Taiwan",
       "count": 1
     }
@@ -287,11 +283,11 @@
   "browsers": [
     {
       "name": "Chrome",
-      "count": 138
+      "count": 105
     },
     {
       "name": "Safari",
-      "count": 52
+      "count": 32
     }
   ],
   "systems": [
@@ -301,19 +297,19 @@
     },
     {
       "name": "iOS",
-      "count": 52
+      "count": 32
     },
     {
       "name": "Android",
-      "count": 43
+      "count": 18
     },
     {
       "name": "Windows",
-      "count": 23
+      "count": 16
     },
     {
       "name": "Linux",
-      "count": 16
+      "count": 15
     }
   ]
 }
