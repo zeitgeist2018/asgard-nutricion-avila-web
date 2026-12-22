@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-21T02:57:12+00:00",
-  "start": "2026-11-21",
-  "end": "2026-12-22",
+  "updated": "2026-12-22T04:42:26+00:00",
+  "start": "2026-11-22",
+  "end": "2026-12-23",
   "days": 30,
-  "total": 107,
+  "total": 104,
   "daily": [
-    {
-      "day": "2026-11-21",
-      "count": 3
-    },
     {
       "day": "2026-11-22",
       "count": 2
@@ -132,6 +128,10 @@
     {
       "day": "2026-12-22",
       "count": 0
+    },
+    {
+      "day": "2026-12-23",
+      "count": 0
     }
   ],
   "pages": [
@@ -139,7 +139,7 @@
       "path": "/",
       "title": "Asgard Nutrición Deportiva",
       "group": "home",
-      "count": 38
+      "count": 36
     },
     {
       "path": "/catalogo.html",
@@ -163,7 +163,7 @@
       "path": "/blog/creatina-suplemento-indispensable-o-gasto-prescindible",
       "title": "Creatina, suplemento indispensable o gasto prescindible.",
       "group": "post",
-      "count": 6
+      "count": 5
     },
     {
       "path": "/blog/la-secta-del-arroz-y-pollo",
@@ -229,7 +229,7 @@
   "locations": [
     {
       "name": "Spain",
-      "count": 36
+      "count": 34
     },
     {
       "name": "Philippines",
@@ -270,16 +270,12 @@
     {
       "name": "Germany",
       "count": 1
-    },
-    {
-      "name": "India",
-      "count": 1
     }
   ],
   "browsers": [
     {
       "name": "Chrome",
-      "count": 81
+      "count": 78
     },
     {
       "name": "Safari",
@@ -305,7 +301,7 @@
     },
     {
       "name": "Windows",
-      "count": 10
+      "count": 7
     },
     {
       "name": "Android",
