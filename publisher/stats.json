@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-23T18:21:17+00:00",
-  "start": "2026-11-23",
-  "end": "2026-12-24",
+  "updated": "2026-12-24T18:00:28+00:00",
+  "start": "2026-11-24",
+  "end": "2026-12-25",
   "days": 30,
-  "total": 107,
+  "total": 102,
   "daily": [
-    {
-      "day": "2026-11-23",
-      "count": 6
-    },
     {
       "day": "2026-11-24",
       "count": 16
@@ -127,10 +123,14 @@
     },
     {
       "day": "2026-12-23",
-      "count": 3
+      "count": 4
     },
     {
       "day": "2026-12-24",
+      "count": 0
+    },
+    {
+      "day": "2026-12-25",
       "count": 0
     }
   ],
@@ -139,24 +139,24 @@
       "path": "/",
       "title": "Asgard Nutrición Deportiva",
       "group": "home",
-      "count": 39
+      "count": 37
     },
     {
       "path": "/catalogo.html",
       "title": "Catálogo",
       "group": "other",
-      "count": 16
-    },
-    {
-      "path": "/blog.html",
-      "title": "Blog",
-      "group": "blog",
-      "count": 7
+      "count": 14
     },
     {
       "path": "/blog/cuando-la-motivacion-no-es-suficiente",
       "title": "Cuando la motivación no es suficiente",
       "group": "post",
+      "count": 6
+    },
+    {
+      "path": "/blog.html",
+      "title": "Blog",
+      "group": "blog",
       "count": 6
     },
     {
@@ -229,7 +229,7 @@
   "locations": [
     {
       "name": "Spain",
-      "count": 35
+      "count": 31
     },
     {
       "name": "Philippines",
@@ -237,7 +237,7 @@
     },
     {
       "name": "Poland",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Canada",
@@ -279,7 +279,7 @@
     },
     {
       "name": "Safari",
-      "count": 27
+      "count": 22
     },
     {
       "name": "Desconocido",
@@ -293,15 +293,15 @@
     },
     {
       "name": "iOS",
-      "count": 27
+      "count": 22
     },
     {
       "name": "Linux",
-      "count": 12
+      "count": 11
     },
     {
       "name": "Windows",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Android",
