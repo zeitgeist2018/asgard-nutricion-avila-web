@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-26T17:04:19+00:00",
-  "start": "2026-11-26",
-  "end": "2026-12-27",
+  "updated": "2026-12-27T17:36:00+00:00",
+  "start": "2026-11-27",
+  "end": "2026-12-28",
   "days": 30,
-  "total": 68,
+  "total": 61,
   "daily": [
-    {
-      "day": "2026-11-26",
-      "count": 7
-    },
     {
       "day": "2026-11-27",
       "count": 1
@@ -132,6 +128,10 @@
     {
       "day": "2026-12-27",
       "count": 0
+    },
+    {
+      "day": "2026-12-28",
+      "count": 0
     }
   ],
   "pages": [
@@ -139,7 +139,7 @@
       "path": "/",
       "title": "Asgard Nutrición Deportiva",
       "group": "home",
-      "count": 29
+      "count": 27
     },
     {
       "path": "/catalogo.html",
@@ -157,29 +157,23 @@
       "path": "/blog/cuando-la-motivacion-no-es-suficiente",
       "title": "Cuando la motivación no es suficiente",
       "group": "post",
-      "count": 3
+      "count": 2
     },
     {
       "path": "/blog/creatina-suplemento-indispensable-o-gasto-prescindible",
       "title": "Creatina, suplemento indispensable o gasto prescindible.",
       "group": "post",
-      "count": 3
-    },
-    {
-      "path": "/blog/la-secta-del-arroz-y-pollo",
-      "title": "La secta del arroz y pollo",
-      "group": "post",
-      "count": 3
-    },
-    {
-      "path": "/blog/ashwagandha-cortisol-y-la-vida-de-locos-que-llevamos",
-      "title": "Ashwagandha, cortisol, y la vida de locos que llevamos.",
-      "group": "post",
-      "count": 3
+      "count": 2
     },
     {
       "path": "/blog/principios-de-individualidad-dosis-y-frecuencias-de-entrenamiento",
       "title": "Principios de individualidad, dosis y frecuencias de entrenamiento.",
+      "group": "post",
+      "count": 2
+    },
+    {
+      "path": "/blog/la-secta-del-arroz-y-pollo",
+      "title": "La secta del arroz y pollo",
       "group": "post",
       "count": 2
     },
@@ -202,16 +196,22 @@
       "count": 2
     },
     {
-      "path": "/blog/recuerdo-de-un-pasado-mejor",
-      "title": "Recuerdo de un pasado mejor.",
-      "group": "post",
-      "count": 2
-    },
-    {
       "path": "/blog/navidad-en-agosto-y-otros-problemas-del-mundo",
       "title": "Navidad en agosto y otros problemas del mundo.",
       "group": "post",
       "count": 2
+    },
+    {
+      "path": "/blog/ashwagandha-cortisol-y-la-vida-de-locos-que-llevamos",
+      "title": "Ashwagandha, cortisol, y la vida de locos que llevamos.",
+      "group": "post",
+      "count": 2
+    },
+    {
+      "path": "/blog/recuerdo-de-un-pasado-mejor",
+      "title": "Recuerdo de un pasado mejor.",
+      "group": "post",
+      "count": 1
     }
   ],
   "entries": {
@@ -244,22 +244,14 @@
       "count": 8
     },
     {
-      "name": "Seychelles",
-      "count": 5
-    },
-    {
       "name": "France",
-      "count": 3
-    },
-    {
-      "name": "Netherlands",
-      "count": 1
+      "count": 2
     }
   ],
   "browsers": [
     {
       "name": "Chrome",
-      "count": 48
+      "count": 41
     },
     {
       "name": "Safari",
@@ -273,19 +265,19 @@
   "systems": [
     {
       "name": "macOS",
-      "count": 29
+      "count": 24
     },
     {
       "name": "iOS",
       "count": 19
     },
     {
-      "name": "Linux",
-      "count": 8
-    },
-    {
       "name": "Windows",
       "count": 7
+    },
+    {
+      "name": "Linux",
+      "count": 6
     },
     {
       "name": "Android",
